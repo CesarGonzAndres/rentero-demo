@@ -1,0 +1,1 @@
+import{Ct as e,i as t,yt as n}from"./index-C82QR1Rl.js";var r=e(n(),1);function i(){let{toast:e}=t();return{toast:e,success:r.useCallback((t,n)=>{e({title:t,description:n,variant:`success`})},[e]),fail:r.useCallback((t,n,r=`Intenta nuevamente.`)=>{e({title:t,description:n?.response?.data?.error||n?.message||r,variant:`destructive`})},[e])}}export{i as t};
